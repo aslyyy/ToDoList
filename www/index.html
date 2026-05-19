@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+
+    <link rel="stylesheet" href="lib/themetodolist.min.css">
+    <link rel="stylesheet" href="lib/jquery.mobile.icons.min.css">
+    <link rel="stylesheet" href="lib/jquery.mobile.structure-1.4.5.min.css">
+    <link rel="stylesheet" href="css/index.css">
+
+    <script src="lib/jquery.min.js"></script>
+    <script src="lib/jquery.mobile-1.4.5.min.js"></script>
+    <script src="js/index.js"></script>
+</head>
+<body>
+    <div data-role="page">
+        <div data-role="header">
+            <h1>ToDo List</h1>
+        </div>
+
+        <div role="main" class="ui-content">
+            <form>
+                <label for="task">Ajouter une tâche</label>
+                <input type="text" id="task" placeholder="Nouvelle tâche">
+                <input type="button" value="Ajouter" onclick="ajouterTache()">
+                <input type="button" value="Réinitialiser" onclick="reinitialiser()">
+            </form>
+
+            <div id="blocEnCours" hidden>
+                <h3>En cours</h3>
+                <ul id="listeEnCours" data-role="listview" data-inset="true"></ul>
+            </div>
+
+            <div id="blocTerminees" hidden>
+                <h3>Terminées</h3>
+                <ul id="listeTerminees" data-role="listview" data-inset="true"></ul>
+            </div>
+        </div>
+
+        <div data-role="footer" data-position="fixed">
+            <h1>DIC3TR &copy; 2026</h1>
+        </div>
+    </div>
+</body>
+</html>
